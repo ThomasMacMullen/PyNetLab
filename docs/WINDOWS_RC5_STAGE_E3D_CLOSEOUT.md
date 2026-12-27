@@ -1,6 +1,6 @@
 # Stage E3D review closeout and RC6 package preparation
 
-**Updated 2026-12-23 (Eastern).** Maintainer-reported institutional review and exact RC6 recipient package confirmation received. Credential-free source retrieval verified. The initial private RC6 controlled evaluation passed approval, source and toolchain gates but stopped during input reconciliation. A review-form R2 correction is prepared; public Windows binary redistribution HOLD.
+**Updated 2026-12-26 (Eastern).** Maintainer-reported institutional review and exact RC6 recipient package confirmation received. Credential-free source retrieval verified. The initial private RC6 controlled evaluation passed approval, source and toolchain gates but stopped during input reconciliation. R2 is maintainer-confirmed, source-only publication and public source verification are complete, and the private RC6 retry has passed its approval gate; public Windows binary redistribution HOLD.
 
 ## Reported institutional disposition
 
@@ -93,8 +93,12 @@ the period required by applicable third-party licensing obligations.
    companion omitted two exact historical wheel comparison records. Both
    originals are retained, and the private R2 preparation has restored and
    tested their byte-exact staging. Do not change or overwrite the R1 source
-   release. R2 requires a new exact package confirmation, public source-only
-   delivery and credential-free verification, and a new private build request.
+   release. On 2026-12-26 the maintainer confirmed exact R2 review coverage
+   and authorized publication and retry. The [R2 source-only prerelease](https://github.com/thomasmacmullen-dotcom/PyNetLab/releases/tag/windows-rc6-recipient-source-r2)
+   and [credential-free preflight](https://github.com/thomasmacmullen-dotcom/PyNetLab/actions/runs/52031017473)
+   verify the exact archive, checksum, 250 members and 26 recipe files; see
+   [receipt](license-evidence/rc6-r2-source-release-receipt.json). The private
+   hash-bound retry has passed its approval gate and entered Windows evaluation.
 6. Remaining: complete the private RC6 build, verify the exact installer,
    perform RC6-specific manual acceptance and applicable reconstruction
    validation, and obtain separate E4 public Windows release authorization.
