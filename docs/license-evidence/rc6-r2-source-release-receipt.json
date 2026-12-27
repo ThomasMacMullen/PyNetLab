@@ -1,0 +1,31 @@
+{
+  "record_date_eastern": "2026-12-26",
+  "type": "source-only prerelease publication and signed-out retrieval evidence",
+  "revision": "R2",
+  "repository": "thomasmacmullen-dotcom/PyNetLab",
+  "tag": "windows-rc6-recipient-source-r2",
+  "tag_target_commit": "0a919551a75bbcb56cb7655fdb904c435c32b047",
+  "release_url": "https://github.com/thomasmacmullen-dotcom/PyNetLab/releases/tag/windows-rc6-recipient-source-r2",
+  "release_pre_release": true,
+  "archive": {
+    "filename": "PyNetLab-RC6-Recipient-Source-R2.zip",
+    "size_bytes": 110373706,
+    "sha256": "8b391ee0f3f58c7108313e5a9731ca751a3c75aff347233ac920acb8bf0cbbaf",
+    "asset_url": "https://github.com/thomasmacmullen-dotcom/PyNetLab/releases/download/windows-rc6-recipient-source-r2/PyNetLab-RC6-Recipient-Source-R2.zip",
+    "checksum_file_sha256": "18da8617c02b31b617a21ea7086221cdcb2179dd841244bf9db70b4f6d96a51e",
+    "manifest_members": 250,
+    "recipe_files": 26
+  },
+  "review": "Maintainer confirmed coverage of exact R2 package by qualified review and authorized publication and private retry on 2026-12-26; not independently authenticated legal advice.",
+  "source_preflight": {
+    "run_id": 52031017473,
+    "job_id": 160877251233,
+    "status": "success",
+    "credential_free_retrieval": true,
+    "zip_hash_verified": true,
+    "checksum_companion_verified": true,
+    "all_manifest_and_recipe_hashes_verified": true
+  },
+  "correction": "Restored exact retained BUILD_WHEELS.json and WHEEL_LOCK.txt and fail-closed staging tests. Underlying application/upstream source and component license/attribution texts unchanged. First prerelease preserved unchanged.",
+  "public_binary": "HOLD; controlled build only, separate E4 authorization required."
+}
