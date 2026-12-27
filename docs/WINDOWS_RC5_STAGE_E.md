@@ -147,7 +147,7 @@ Reference official [Qt LGPL guidance](https://www.qt.io/development/open-source-
 The exact version-specific license texts and source archives, not this
 summary, must support each disposition. No pending item implies approval.
 
-## RC6: initial private build stopped; correction prepared (public binary HOLD)
+## RC6: R2 private controlled retry (public binary HOLD)
 
 [Stage E3D closeout](WINDOWS_RC5_STAGE_E3D_CLOSEOUT.md) records that the maintainer
 reports IU review complete, with no additional conditions or ownership claim.
@@ -173,10 +173,15 @@ omitted `BUILD_WHEELS.json` and `WHEEL_LOCK.txt`. No RC6 installer was built.
 The exact original records were recovered from the retained baseline source
 candidates. A corrected R2 source package and recipe were prepared privately;
 20 local gate tests and the exact original archive/wheel/lock reconciliation
-passed. R2 requires exact-package confirmation, version-specific source-only
-publication, credential-free verification and a new hash-bound private build
-request; the first source release must remain unchanged. The public Windows release remains on
-HOLD; existing RC5 remains frozen.
+passed. The maintainer confirmed exact R2 coverage and authorized continuation on
+2026-12-26. The separate [R2 source-only prerelease](https://github.com/thomasmacmullen-dotcom/PyNetLab/releases/tag/windows-rc6-recipient-source-r2)
+was published without replacing R1; [public preflight 52031017473](https://github.com/thomasmacmullen-dotcom/PyNetLab/actions/runs/52031017473)
+verified credential-free retrieval, both assets, all 250 manifest members
+and 26 recipe files. See the [R2 publication receipt](license-evidence/rc6-r2-source-release-receipt.json).
+The corrected recipe and new hash-bound approval/request were applied in the
+private evaluation mirror. The second RC6 run passed the approval gate and
+entered Windows evaluation. No new installer is verified yet. Public Windows
+redistribution remains HOLD; existing RC5 and R1 source release remain frozen.
 
 ## E4: release gate (HOLD)
 
