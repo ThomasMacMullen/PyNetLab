@@ -1,0 +1,51 @@
+name: RC6 R2 recipient source public retrieval preflight
+on:
+  push:
+    branches: [windows-rc5-controlled-evaluation]
+    paths: ['.github/workflows/windows-rc6-r2-source-preflight.yml']
+permissions:
+  contents: read
+jobs:
+  verify-recipient-source:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+      - name: Verify frozen application commit exists
+        run: git cat-file -e 'eec60b5df6b9e32b2a8880d6cccc90302dec9437^{commit}'
+      - name: Verify recipient source without credentials; no compiler or build
+        env:
+          PYTHONPATH: scripts
+        run: |
+          python3 - <<'PY'
+          import hashlib
+          import urllib.request
+          import tempfile
+          from pathlib import Path
+          from prepare_rc6_build import download, verify_bundle, RECIPE, sha
+          source = {
+              "url": "https://github.com/thomasmacmullen-dotcom/PyNetLab/releases/download/windows-rc6-recipient-source-r2/PyNetLab-RC6-Recipient-Source-R2.zip",
+              "sha256": "8b391ee0f3f58c7108313e5a9731ca751a3c75aff347233ac920acb8bf0cbbaf",
+          }
+          # This mapping specifies byte identity only: no approval or build request is issued.
+          expected = {"recipient_source": source}
+          with tempfile.TemporaryDirectory() as temp:
+              archive = Path(temp) / "recipient.zip"
+              download(expected, archive)
+              assert archive.stat().st_size == 110373706, "Published ZIP size changed"
+              files = verify_bundle(archive, expected, Path.cwd())
+              assert len(files) == 250 and len(RECIPE) == 26
+              with urllib.request.urlopen(source["url"] + ".sha256", timeout=90) as response:
+                  checksum = response.read(4096)
+              assert hashlib.sha256(checksum).hexdigest() == "18da8617c02b31b617a21ea7086221cdcb2179dd841244bf9db70b4f6d96a51e"
+              assert checksum.decode("utf-8").split()[0] == source["sha256"]
+              print("Verified credential-free download:", source["url"])
+              print("ZIP bytes:", archive.stat().st_size)
+              print("SHA-256:", sha(archive))
+              print("Manifest members verified:", len(files))
+              print("Recipe files verified:", len(RECIPE))
+              print("PASS: source preflight only; no installer or approval generated.")
+          PY
