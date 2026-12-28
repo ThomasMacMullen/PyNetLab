@@ -17,6 +17,8 @@ There are two ways to run PyNetLab.
 | **[Windows installer (RC6)](https://github.com/thomasmacmullen-dotcom/PyNetLab/releases/download/windows-installer-rc6/PyNetLab-1.0.0-Windows-x64-Installer-RC6-Controlled-Evaluation.exe)** | Windows users who want to try PyNetLab without installing Python. Public evaluation release, x64. |
 | **[Version 1.0 source release](https://github.com/thomasmacmullen-dotcom/PyNetLab/releases/tag/v1.0)** | Anyone who wants to run PyNetLab from Python, inspect the code or make changes. Stable source release. |
 
+**New to PyNetLab?** Start with the [illustrated installation guide](docs/INSTALLATION_GUIDE.md), which walks through setup, a first-lab check, troubleshooting and uninstalling.
+
 [All releases](https://github.com/thomasmacmullen-dotcom/PyNetLab/releases)
 
 ### Windows installation

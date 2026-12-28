@@ -3,7 +3,7 @@
 ## Before the first class (instructor / IT)
 
 - Record the PyNetLab build/version and source commit. Use one consistent build across an assignment.
-- Download the correct native beta package or use the source launch method. Extract the entire archive. Test on representative Windows, Linux or Apple silicon systems as applicable. Follow institutional security policy; unsigned beta binaries may be blocked.
+- Use the [installation guide](INSTALLATION_GUIDE.md) to choose the stable source release or the exact public Windows RC6 x64 evaluation installer. Extract the entire archive when running from source. Test on representative systems. Follow institutional security policy; the RC6 installer is unsigned and may be blocked. Other native evaluation builds are not public release assets.
 - Confirm users can launch without administrator privileges on the intended system, can save in their home/Documents folder, and can access the 76 labs, Help > Student workbook and guides.
 - Check a lab (02, 68, 74), a trace export, activity report, and save/reopen. Confirm screen size, magnification, keyboard navigation and assistive technology with actual student users.
 - Provide an alternative route for students unable to run the application, e.g. instructor-provided traces and a written analysis or a supervised lab machine.
@@ -43,4 +43,4 @@ Use local course-approved submission methods (such as Canvas). Students submit t
 - Instructor performs manual smoke tests on a representative deployment machine.
 - Workbook tasks and core commands validated against the current simulator.
 - Accessibility review and alternative workflow documented; full assistive-technology testing is not yet complete.
-- Original source licensing is complete (MIT); third-party binary redistribution review remains a separate stable-release gate.
+- Original source licensing is MIT. Public Windows RC6 distribution is limited to the exact accepted evaluation installer and its version-specific notices and corresponding source. Any later binary or stable native release requires its own distribution review.
