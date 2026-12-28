@@ -66,6 +66,14 @@ python run.py
 
 Use `python3` instead of `python` if that is how Python is installed on your system. The [packaging guide](docs/PACKAGING_GUIDE.md) contains additional information for developers.
 
+## A look at PyNetLab
+
+![Campus network in the PyNetLab topology editor, with Router 1 selected and its configuration controls visible](docs/screenshots/campus-topology.png)
+
+This is lab 10, a campus network with two connected LANs. Select any device to inspect its configuration, or use the console to test connectivity between the networks.
+
+The [screenshot gallery](docs/SCREENSHOTS.md) also shows the lab browser, simulated console, packet diagnostics and Dijkstra explorer. Screenshots were captured from the PyNetLab 1.0 source application on Linux; window appearance may differ on Windows.
+
 ## Your first lab
 
 You don't need much networking experience to start exploring the simulator.
