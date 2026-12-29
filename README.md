@@ -14,18 +14,18 @@ There are two ways to run PyNetLab.
 
 | Download | Who it's for |
 | --- | --- |
-| **[Windows installer (RC6)](https://github.com/thomasmacmullen-dotcom/PyNetLab/releases/download/windows-installer-rc6/PyNetLab-1.0.0-Windows-x64-Installer-RC6-Controlled-Evaluation.exe)** | Windows users who want to try PyNetLab without installing Python. Public evaluation release, x64. |
-| **[Version 1.0 source release](https://github.com/thomasmacmullen-dotcom/PyNetLab/releases/tag/v1.0)** | Anyone who wants to run PyNetLab from Python, inspect the code or make changes. Stable source release. |
+| **[Windows installer (RC6)](https://github.com/ThomasMacMullen/PyNetLab/releases/download/windows-installer-rc6/PyNetLab-1.0.0-Windows-x64-Installer-RC6-Controlled-Evaluation.exe)** | Windows users who want to try PyNetLab without installing Python. Public evaluation release, x64. |
+| **[Version 1.0 source release](https://github.com/ThomasMacMullen/PyNetLab/releases/tag/v1.0)** | Anyone who wants to run PyNetLab from Python, inspect the code or make changes. Stable source release. |
 
 **New to PyNetLab?** Start with the [illustrated installation guide](docs/INSTALLATION_GUIDE.md), which walks through setup, a first-lab check, troubleshooting and uninstalling.
 
-[All releases](https://github.com/thomasmacmullen-dotcom/PyNetLab/releases)
+[All releases](https://github.com/ThomasMacMullen/PyNetLab/releases)
 
 ### Windows installation
 
 The Windows RC6 installer is an unsigned public evaluation build, separate from the stable v1.0 source release. It has been manually tested on Windows 10 and Windows 11 (x64).
 
-1. Open the [RC6 release page](https://github.com/thomasmacmullen-dotcom/PyNetLab/releases/tag/windows-installer-rc6) and read the release notes.
+1. Open the [RC6 release page](https://github.com/ThomasMacMullen/PyNetLab/releases/tag/windows-installer-rc6) and read the release notes.
 2. Make sure the Microsoft Visual C++ x64 Redistributable (version 14.44.35207 or later) is installed. It is available from [Microsoft](https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist).
 3. Download the installer and verify its SHA-256 checksum against the checksum published with the release.
 4. Run the installer and follow the setup prompts.
@@ -46,11 +46,11 @@ Compare the result with the published checksum:
 a3f7ee2d4e2449c96a88052b7bdb12065185629776218c61fd6c4c1f8d4394e0
 ```
 
-The [RC6 release page](https://github.com/thomasmacmullen-dotcom/PyNetLab/releases/tag/windows-installer-rc6) contains the installer information and checksum. The version-specific [corresponding source package (R2)](https://github.com/thomasmacmullen-dotcom/PyNetLab/releases/tag/windows-rc6-recipient-source-r2) is available separately at no charge. See [Licensing and source availability](#licensing-and-source-availability) below.
+The [RC6 release page](https://github.com/ThomasMacMullen/PyNetLab/releases/tag/windows-installer-rc6) contains the installer information and checksum. The version-specific [corresponding source package (R2)](https://github.com/ThomasMacMullen/PyNetLab/releases/tag/windows-rc6-recipient-source-r2) is available separately at no charge. See [Licensing and source availability](#licensing-and-source-availability) below.
 
 ### Running from Python
 
-Download and extract the [v1.0 source release](https://github.com/thomasmacmullen-dotcom/PyNetLab/releases/tag/v1.0). Python 3.11 is the tested version. From a terminal in the extracted project folder, run:
+Download and extract the [v1.0 source release](https://github.com/ThomasMacMullen/PyNetLab/releases/tag/v1.0). Python 3.11 is the tested version. From a terminal in the extracted project folder, run:
 
 ```sh
 python -m pip install -r requirements.txt
@@ -60,7 +60,7 @@ python run.py
 You can also clone the repository if you would like to work with the latest development code:
 
 ```sh
-git clone https://github.com/thomasmacmullen-dotcom/PyNetLab.git
+git clone https://github.com/ThomasMacMullen/PyNetLab.git
 cd PyNetLab
 python -m pip install -r requirements.txt
 python run.py
@@ -178,7 +178,7 @@ The goal is to help students understand networking concepts. PyNetLab complement
 
 If you are an instructor using PyNetLab, I would love to hear how you are using it in your course. Suggestions for labs, improvements to existing exercises and reports of confusing or incorrect simulator behavior are welcome.
 
-- Report bugs or suggest improvements through [GitHub Issues](https://github.com/thomasmacmullen-dotcom/PyNetLab/issues).
+- Report bugs or suggest improvements through [GitHub Issues](https://github.com/ThomasMacMullen/PyNetLab/issues).
 - For bug reports, include the PyNetLab version, operating system, the lab or project involved, and the steps needed to reproduce the problem.
 - Pull requests are welcome. Please describe what changed and include tests where appropriate.
 
@@ -192,8 +192,8 @@ Set the environment variable `QT_QPA_PLATFORM=offscreen` for headless GUI testin
 
 ## Version history and research
 
-- [v1.0](https://github.com/thomasmacmullen-dotcom/PyNetLab/releases/tag/v1.0) is the first major stable **source** release.
-- [Windows Installer RC6](https://github.com/thomasmacmullen-dotcom/PyNetLab/releases/tag/windows-installer-rc6) is the publicly available unsigned Windows evaluation installer.
+- [v1.0](https://github.com/ThomasMacMullen/PyNetLab/releases/tag/v1.0) is the first major stable **source** release.
+- [Windows Installer RC6](https://github.com/ThomasMacMullen/PyNetLab/releases/tag/windows-installer-rc6) is the publicly available unsigned Windows evaluation installer.
 - v0.9 remains available as an earlier stable source release.
 - The v0.6 tag is the frozen CCSC Central Plains 2027 research baseline. Use that version when citing research conducted with that baseline, rather than attributing later features or results to it.
 
@@ -207,8 +207,8 @@ For the Windows RC6 installer, the applicable installer notices and source-deliv
 
 The corresponding source for the exact RC6 installer is available from the version-specific source release:
 
-- [RC6 recipient source R2 ZIP](https://github.com/thomasmacmullen-dotcom/PyNetLab/releases/download/windows-rc6-recipient-source-r2/PyNetLab-RC6-Recipient-Source-R2.zip)
-- [Source release and checksum](https://github.com/thomasmacmullen-dotcom/PyNetLab/releases/tag/windows-rc6-recipient-source-r2)
+- [RC6 recipient source R2 ZIP](https://github.com/ThomasMacMullen/PyNetLab/releases/download/windows-rc6-recipient-source-r2/PyNetLab-RC6-Recipient-Source-R2.zip)
+- [Source release and checksum](https://github.com/ThomasMacMullen/PyNetLab/releases/tag/windows-rc6-recipient-source-r2)
 
 Use that archive, not the automatically generated GitHub source ZIP or tarball, for the RC6 corresponding source package.
 

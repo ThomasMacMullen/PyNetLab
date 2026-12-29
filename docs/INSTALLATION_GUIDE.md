@@ -35,10 +35,10 @@ RC6 setup checks the runtime and stops if it is missing or out of date; it does 
 
 ### 3. Download the installer
 
-Open the [Windows RC6 release page](https://github.com/thomasmacmullen-dotcom/PyNetLab/releases/tag/windows-installer-rc6). Read the release information and download these two assets:
+Open the [Windows RC6 release page](https://github.com/ThomasMacMullen/PyNetLab/releases/tag/windows-installer-rc6). Read the release information and download these two assets:
 
-- [PyNetLab-1.0.0-Windows-x64-Installer-RC6-Controlled-Evaluation.exe](https://github.com/thomasmacmullen-dotcom/PyNetLab/releases/download/windows-installer-rc6/PyNetLab-1.0.0-Windows-x64-Installer-RC6-Controlled-Evaluation.exe)
-- [Installer SHA-256 checksum file](https://github.com/thomasmacmullen-dotcom/PyNetLab/releases/download/windows-installer-rc6/PyNetLab-1.0.0-Windows-x64-Installer-RC6-Controlled-Evaluation.exe.sha256)
+- [PyNetLab-1.0.0-Windows-x64-Installer-RC6-Controlled-Evaluation.exe](https://github.com/ThomasMacMullen/PyNetLab/releases/download/windows-installer-rc6/PyNetLab-1.0.0-Windows-x64-Installer-RC6-Controlled-Evaluation.exe)
+- [Installer SHA-256 checksum file](https://github.com/ThomasMacMullen/PyNetLab/releases/download/windows-installer-rc6/PyNetLab-1.0.0-Windows-x64-Installer-RC6-Controlled-Evaluation.exe.sha256)
 
 Keep both files in the same folder, such as Downloads. The installer is about 17 MB. You do not need the automatically generated Source code ZIP to install the EXE.
 
@@ -94,7 +94,7 @@ Use the stable source release if you prefer to work with Python or if a native i
 
 ### 1. Get the source
 
-1. Visit the [PyNetLab v1.0 stable source release](https://github.com/thomasmacmullen-dotcom/PyNetLab/releases/tag/v1.0).
+1. Visit the [PyNetLab v1.0 stable source release](https://github.com/ThomasMacMullen/PyNetLab/releases/tag/v1.0).
 2. Under **Assets**, choose **Source code (zip)**.
 3. Extract the *entire* ZIP into a folder you can write to, such as a Projects folder in your home directory. Do not run the program from inside the ZIP viewer.
 4. Open the extracted PyNetLab folder containing both `run.py` and `requirements.txt`. Open a terminal in that folder.
@@ -180,7 +180,7 @@ Do not save coursework in the PyNetLab application installation folder. If you s
 | I cannot see the entire network | Choose **Teaching > Fit topology**. |
 | I cannot save a project | Save a new file in a folder where you have write permission, outside the application folder. |
 
-For assistance, use the [GitHub issue tracker](https://github.com/thomasmacmullen-dotcom/PyNetLab/issues) or contact your instructor. Include your Windows or other OS version, architecture, PyNetLab version, installation method and exact error text. If reporting a simulation issue, include the lab number and steps to reproduce it. Remove personal information, credentials and private network details from attachments.
+For assistance, use the [GitHub issue tracker](https://github.com/ThomasMacMullen/PyNetLab/issues) or contact your instructor. Include your Windows or other OS version, architecture, PyNetLab version, installation method and exact error text. If reporting a simulation issue, include the lab number and steps to reproduce it. Remove personal information, credentials and private network details from attachments.
 
 ## Removing PyNetLab
 
@@ -198,10 +198,10 @@ The original PyNetLab application code and documentation are published under the
 
 For the exact Windows RC6 installer, the installed application includes `THIRD_PARTY_NOTICES.md`, `SOURCE_DELIVERY.txt` and the `dependency-notices/` directory. The version-specific corresponding source archive and checksum are available at no charge:
 
-- [RC6 recipient source R2 ZIP](https://github.com/thomasmacmullen-dotcom/PyNetLab/releases/download/windows-rc6-recipient-source-r2/PyNetLab-RC6-Recipient-Source-R2.zip)
-- [R2 source release and checksum](https://github.com/thomasmacmullen-dotcom/PyNetLab/releases/tag/windows-rc6-recipient-source-r2)
+- [RC6 recipient source R2 ZIP](https://github.com/ThomasMacMullen/PyNetLab/releases/download/windows-rc6-recipient-source-r2/PyNetLab-RC6-Recipient-Source-R2.zip)
+- [R2 source release and checksum](https://github.com/ThomasMacMullen/PyNetLab/releases/tag/windows-rc6-recipient-source-r2)
 
-Use this recipient ZIP, not the automatically generated GitHub Source code archive, for the installer-specific corresponding source and reconstruction materials. The historical source delivery release record predates the public installer authorization; the [RC6 installer release page](https://github.com/thomasmacmullen-dotcom/PyNetLab/releases/tag/windows-installer-rc6) describes the current authorization for the exact published EXE. Report source-access problems through the [issue tracker](https://github.com/thomasmacmullen-dotcom/PyNetLab/issues).
+Use this recipient ZIP, not the automatically generated GitHub Source code archive, for the installer-specific corresponding source and reconstruction materials. The historical source delivery release record predates the public installer authorization; the [RC6 installer release page](https://github.com/ThomasMacMullen/PyNetLab/releases/tag/windows-installer-rc6) describes the current authorization for the exact published EXE. Report source-access problems through the [issue tracker](https://github.com/ThomasMacMullen/PyNetLab/issues).
 
 ## Where to go next
 

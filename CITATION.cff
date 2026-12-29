@@ -6,6 +6,6 @@ authors:
   - family-names: MacMullen
     given-names: Thomas
 version: "1.0.0"
-repository-code: "https://github.com/thomasmacmullen-dotcom/PyNetLab"
+repository-code: "https://github.com/ThomasMacMullen/PyNetLab"
 license: MIT
 date-released: "2026-12-20"
