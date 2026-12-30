@@ -8,6 +8,10 @@ With PyNetLab, you can design network topologies, configure devices, run command
 
 PyNetLab is free and open source. It is written in Python using PySide6.
 
+## Video introduction
+
+[Watch Meet PyNetLab: A Free Network Simulator for Students and Educators on YouTube](https://youtu.be/ZqpN8RF7Zgg). The first video in the PyNetLab demonstration series introduces the simulator, its lab library, packet diagnostics and Dijkstra explorer.
+
 ## Download and get started
 
 There are two ways to run PyNetLab.
